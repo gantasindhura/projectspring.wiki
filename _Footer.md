@@ -7,3 +7,6 @@ This is the main annotation in springboot where it identifies the minimal config
 *identifies and added/autoconfigure
 Venkata Narayana Padamati8:43 PM
 How to start springboot application -> main () class @springbootapp annotation
+
+
+SpringApplication.run() - is responsible for starting springboot application with embedded server while referring your application.properties including initialising spring context to maintain all java bean dependency management  
